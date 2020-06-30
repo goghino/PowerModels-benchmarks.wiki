@@ -33,7 +33,14 @@ ADD_FFLAGS="-fPIC -fexceptions -fbackslash"       \
 </code></pre>
 
 The installation of such custom-built IPOPT can be used for JuMP, see demo example at `/Users/Juraj/Documents/Code/Julia/customIpopt.jl`.
-* ASL (AMPL Solver Library). The source code is available at http://www.netlib.org, and COIN-OR's ThirdParty-ASL project can be used to build a library that is recognized by Ipopt's build system. NOTE: This is only required if you want to use Ipopt from AMPL and want to compile the Ipopt AMPL solver executable.
+* `$JULIA_IPOPT_LIBRARY_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" JULIA_IPOPT_EXECUTABLE_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" julia /Users/Juraj/.julia/packages/Ipopt/ruIXY/deps/build.jl --verbose`
+  * [ Info: Found a valid dl path libipopt.3.dylib while looking for libipopt
+[ Info: /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib/libipopt.3.dylib matches our search criteria of libipopt
+[ Info: /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib/ipopt does not exist, reporting unsatisfied
+ERROR: LoadError: Could not install custom libraries from /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib and /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib.
+  * see https://github.com/jump-dev/Ipopt.jl/issues/195
+
+* ?????????????  ASL (AMPL Solver Library). The source code is available at http://www.netlib.org, and COIN-OR's ThirdParty-ASL project can be used to build a library that is recognized by Ipopt's build system. NOTE: This is only required if you want to use Ipopt from AMPL and want to compile the Ipopt AMPL solver executable.
   * ./get.ASL
   * ./configure --prefix=/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix
   * make && make install
