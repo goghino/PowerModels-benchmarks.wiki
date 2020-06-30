@@ -17,7 +17,7 @@ The package manager is entered by `]` in REPL mode, show commands by `?`, exit b
 * `a = 1_000_000`
 * LaTex variable names: e.g. `\pi = 22/7`
 
-#Distributed computing in Julia
+# Distributed computing in Julia
 The flow is controlled from the master process, initiates one-sided communication and issues the remote calls (different from MPI’s SPMD model)
 * @everywhere macro
 * futures: spawn(), spawnat(), remotecall(), or blocking remotecall_fetch()
