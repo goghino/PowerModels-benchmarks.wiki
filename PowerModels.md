@@ -5,13 +5,13 @@
 ## Julia Inatallation:
 * Julia - downloaded binary v1.4.0 https://julialang.org/downloads/
 * Juno (official Julia’s IDE)
-  *  1. install Atom
-  *  2. uber-juno package http://docs.junolab.org/latest/man/basic_usage/
+  1. Install Atom
+  2. Install uber-juno package http://docs.junolab.org/latest/man/basic_usage/
 
 ## PowerModels Dependencies:
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
-  * Installation of custom IPOPT binary https://github.com/jump-dev/Ipopt.jl
+  * Installation of custom-built IPOPT binary https://github.com/jump-dev/Ipopt.jl
 
 ## PowerModels:
 * install PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
