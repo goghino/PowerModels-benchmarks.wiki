@@ -1,7 +1,21 @@
-General description of the package
+# General description of the package
 
-Installation and dependencies
+# Installation and dependencies
 
-An example how to run a demo program
+## Julia Inatallation:
+* Julia - downloaded binary v1.4.0 https://julialang.org/downloads/
+* Juno (official Julia’s IDE)
+  *  1. install Atom
+  *  2. uber-juno package http://docs.junolab.org/latest/man/basic_usage/
 
-Changing user parameters (OPF formulation, OPF solver, ...)
+## PowerModels Dependencies:
+* InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
+* JuMP or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
+
+## PowerModels:
+* install PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
+* run opf or some demo https://lanl-ansi.github.io/PowerModels.jl/stable/quickguide/
+
+# An example how to run a demo program
+
+# Changing user parameters (OPF formulation, OPF solver, ...)
