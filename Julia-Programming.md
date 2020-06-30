@@ -1,7 +1,7 @@
 This page summarizes some useful tricks and good programming practice in Julia (in order to improve code readability or performance)
 
 # Julia package manager
-The package manager is entered by `]` in REPL mode, show commands by `?`, exit by backspace. Commands from REPL:
+The package manager is entered by `]` in REPL mode, show commands by `?`, exit by backspace. Alternatively, use commands from REPL:
 * `using Pkg`
 * `Pkg.update()`
 * `Pkg.installed()`
