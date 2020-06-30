@@ -10,7 +10,7 @@
 
 ## PowerModels Dependencies:
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
-* JuMP or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
+* JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
 
 ## PowerModels:
 * install PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
