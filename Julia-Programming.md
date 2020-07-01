@@ -33,7 +33,7 @@ The flow is controlled from the master process, initiates one-sided communicatio
 * SharedArrays 
 
 # Resources
-* Julia tutorial - examples @ ~/Code/Julia https://syl1.gitbook.io/julia-language-a-concise-tutorial/language-core/getting-started
-* Julia Manual: https://docs.julialang.org/en/v1/manual/getting-started/
+* Julia manual: https://docs.julialang.org/en/v1/manual/getting-started/
 * Julia book: https://benlauwens.github.io/ThinkJulia.jl/latest/book.html
-* differences from Matlab: https://docs.julialang.org/en/v1/manual/noteworthy-differences/
+* Julia tutorial - examples @ ~/Code/Julia https://syl1.gitbook.io/julia-language-a-concise-tutorial/language-core/getting-started
+* Differences from Matlab: https://docs.julialang.org/en/v1/manual/noteworthy-differences/
