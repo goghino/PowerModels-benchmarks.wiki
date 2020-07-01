@@ -13,14 +13,13 @@
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
 
 ### Installation of custom-built IPOPT binary for JuMP https://github.com/jump-dev/Ipopt.jl
-The Ipopt code is located at `/Users/Juraj/Documents/Code/Julia/ipopt-git`. Using the following configure script 
-
 Note that in order to obtain the Ipopt AMPL solver executable we need to first obtain ASL (AMPL Solver Library) i.e., ThirdParty-ASL, and then use configure with --with-asl flags). The ASL source code is available at COIN-OR's ThirdParty-ASL project, which can be used to build a library that is recognized by Ipopt's build system. 
   * https://github.com/coin-or-tools/ThirdParty-ASL
   * ./get.ASL
   * ./configure --prefix=/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix
   * make && make install
 
+The Ipopt code is located at `/Users/Juraj/Documents/Code/Julia/ipopt-git`. Using the following configure script:
 <pre><code>
 #intel MKL 32 bit sequential version
 MKL_OPTIONS="-m64 -I${MKLROOT}/include"
