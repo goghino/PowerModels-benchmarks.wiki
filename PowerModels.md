@@ -13,7 +13,13 @@
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
 
 ### Installation of custom-built IPOPT binary for JuMP https://github.com/jump-dev/Ipopt.jl
-The Ipopt code is located at `/Users/Juraj/Documents/Code/Julia/ipopt-git`. Using the following configure script.
+The Ipopt code is located at `/Users/Juraj/Documents/Code/Julia/ipopt-git`. Using the following configure script 
+
+Note that in order to obtain the Ipopt AMPL solver executable we need to first obtain ASL (AMPL Solver Library) i.e., ThirdParty-ASL, and then use configure with --with-asl flags). The ASL source code is available at COIN-OR's ThirdParty-ASL project, which can be used to build a library that is recognized by Ipopt's build system. 
+  * https://github.com/coin-or-tools/ThirdParty-ASL
+  * ./get.ASL
+  * ./configure --prefix=/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix
+  * make && make install
 
 <pre><code>
 #intel MKL 32 bit sequential version
@@ -25,25 +31,17 @@ ADD_CFLAGS="-fPIC -fno-common -fexceptions"       \
 ADD_CXXFLAGS="-fPIC -fno-common -fexceptions"     \
 ADD_FFLAGS="-fPIC -fexceptions -fbackslash"       \
 ../configure F77=gfortran CC=gcc  CXX=g++         \
- --disable-shared --with-pic --enable-static      \
+ --enable-shared --with-pic --disable-static      \
  --prefix="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall"   \
- --exec-prefix="/Users/Juraj/Documents/Code/Julia/ipopt-git/mybin" \
  --disable-java \
+ --with-asl="yes" \
+ --with-asl-lflags="-L/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix/lib -lcoinasl" \
+ --with-asl-cflags="-I/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix/include/coin-or/asl" \
  --with-pardiso="-L/usr/local/Cellar/gcc/9.3.0_1/lib/gcc/9 /Users/Juraj/Libraries/pardiso/libpardiso700-MACOS-X86-64.dylib -lgfortran -lgomp -lquadmath"
 </code></pre>
 
 The installation of such custom-built IPOPT can be used for JuMP, see demo example at `/Users/Juraj/Documents/Code/Julia/customIpopt.jl`.
-* `$JULIA_IPOPT_LIBRARY_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" JULIA_IPOPT_EXECUTABLE_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" julia /Users/Juraj/.julia/packages/Ipopt/ruIXY/deps/build.jl --verbose`
-  * [ Info: Found a valid dl path libipopt.3.dylib while looking for libipopt
-[ Info: /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib/libipopt.3.dylib matches our search criteria of libipopt
-[ Info: /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib/ipopt does not exist, reporting unsatisfied
-ERROR: LoadError: Could not install custom libraries from /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib and /Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib.
-  * see https://github.com/jump-dev/Ipopt.jl/issues/195
-
-* ?????????????  ASL (AMPL Solver Library). The source code is available at http://www.netlib.org, and COIN-OR's ThirdParty-ASL project can be used to build a library that is recognized by Ipopt's build system. NOTE: This is only required if you want to use Ipopt from AMPL and want to compile the Ipopt AMPL solver executable.
-  * ./get.ASL
-  * ./configure --prefix=/Users/Juraj/Documents/Code/Julia/ThirdParty-ASL/myprefix
-  * make && make install
+* `JULIA_IPOPT_LIBRARY_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" JULIA_IPOPT_EXECUTABLE_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/bin" julia /Users/Juraj/.julia/packages/Ipopt/ruIXY/deps/build.jl --verbose`
 
 ## PowerModels:
 * install PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
