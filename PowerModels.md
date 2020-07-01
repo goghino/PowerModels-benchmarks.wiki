@@ -3,7 +3,7 @@
 # Installation and dependencies
 
 ## Julia Inatallation:
-* Julia - downloaded binary v1.4.0 https://julialang.org/downloads/
+* Julia - downloaded binary v1.4.2 https://julialang.org/downloads/
 * Juno (official Julia’s IDE)
   1. Install Atom
   2. Install uber-juno package http://docs.junolab.org/latest/man/basic_usage/
