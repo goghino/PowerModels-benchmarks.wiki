@@ -8,6 +8,10 @@
   1. Install Atom
   2. Install uber-juno package http://docs.junolab.org/latest/man/basic_usage/
 
+### Installation at `icsmaster`
+1. Build from source https://github.com/JuliaLang/julia/tree/v1.4.2
+2. Or get a precompiled binary (see above)
+
 ## PowerModels Dependencies:
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
