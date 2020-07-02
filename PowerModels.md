@@ -2,7 +2,7 @@
 
 # Installation and dependencies
 
-## Julia Inatallation:
+## Julia Installation:
 * Julia - download binary v1.4.2 https://julialang.org/downloads/
 * Juno (official Julia’s IDE)
   1. Install Atom
