@@ -43,6 +43,10 @@ ADD_FFLAGS="-fPIC -fexceptions -fbackslash"       \
 The installation of such custom-built IPOPT can be used for JuMP (https://github.com/jump-dev/Ipopt.jl), see demo example at `/Users/Juraj/Documents/Code/Julia/customIpopt.jl`:
 `JULIA_IPOPT_LIBRARY_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" JULIA_IPOPT_EXECUTABLE_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/bin" julia /Users/Juraj/.julia/packages/Ipopt/ruIXY/deps/build.jl --verbose`
 
+Make sure the environment variables are set before you run `using Ipopt.` Also check that `pathof(Ipopt)` matches the one we specified before, similarly that it is in `$HOME/.julia/packages/Ipopt/YJcu4/deps/deps.jl`. If not add debugging `println` to `$HOME/.julia/packages/Ipopt/YJcu4/src/Ipopt.jl`
+
+
+
 ## PowerModels Installation:
 
 ### PowerModels Dependencies:
