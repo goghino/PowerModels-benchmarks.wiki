@@ -45,6 +45,8 @@ The installation of such custom-built IPOPT can be used for JuMP (https://github
 
 Make sure the environment variables are set before you run `using Ipopt.` Also check that `pathof(Ipopt)` matches the one we specified before, similarly that it is in `$HOME/.julia/packages/Ipopt/YJcu4/deps/deps.jl`. If not add debugging `println` to `$HOME/.julia/packages/Ipopt/YJcu4/src/Ipopt.jl`
 
+If it still does not work, remove the `~/.julia` folder and redo the custom installation steps. See the issue at https://github.com/jump-dev/Ipopt.jl/issues/209.
+
 
 
 ## PowerModels Installation:
