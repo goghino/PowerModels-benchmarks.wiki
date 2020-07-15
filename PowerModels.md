@@ -1,10 +1,11 @@
 # General description of the package
+TODO...
 
-# Installation and dependencies
+# Preparation of the environment
 
 ## Julia Installation:
 * Julia - download binary v1.4.2 https://julialang.org/downloads/
-* Juno (official Julia’s IDE)
+* Juno - official Julia’s IDE
   1. Install Atom
   2. Install uber-juno package http://docs.junolab.org/latest/man/basic_usage/
 
@@ -47,18 +48,12 @@ Make sure the environment variables are set before you run `using Ipopt.` Also c
 
 If it still does not work, remove the `~/.julia` folder and redo the custom installation steps. See the issue at https://github.com/jump-dev/Ipopt.jl/issues/209.
 
+## KNITRO installation
 
+# PowerModels Installation:
 
-## PowerModels Installation:
-
-### PowerModels Dependencies:
+### Other useful resources:
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
-
-### PowerModels
-* install PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
-* run opf or some demo https://lanl-ansi.github.io/PowerModels.jl/stable/quickguide/
-
-# An example how to run a demo program
-
-# Changing user parameters (OPF formulation, OPF solver, ...)
+* PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
+* Running OPF example https://lanl-ansi.github.io/PowerModels.jl/stable/quickguide/
