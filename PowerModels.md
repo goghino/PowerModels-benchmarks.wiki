@@ -50,9 +50,8 @@ If it still does not work, remove the `~/.julia` folder and redo the custom inst
 
 ## KNITRO installation
 
-# PowerModels Installation:
 
-### Other useful resources:
+# Further reading
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
 * JuMP https://github.com/jump-dev/JuMP.jl or StructJuMP https://github.com/StructJuMP/StructJuMP.jl
 * PowerModels https://lanl-ansi.github.io/PowerModels.jl/stable/
