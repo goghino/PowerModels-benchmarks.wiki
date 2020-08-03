@@ -50,6 +50,18 @@ If it still does not work, remove the `~/.julia` folder and redo the custom inst
 
 ## KNITRO installation
 
+* Create a KNITRO account : https://www.artelys.com/
+* Download the binaries of KNITRO for linux 64 move it to the home folder 
+* Obtain a trial license (1 month full, 6 months limited)
+  * run at a compute node `srun -p gpu --nodelist=icsnode11 ./get_machine_ID`
+  * paste the output into the request form the machine_ID to get the license
+  * copy the license file to the home folder of the cluster
+* Follow the quick-start guide instruction: https://jump.dev/KNITRO.jl/latest/
+  * export LD_LIBRARY_PATH="$HOME/knitro-12.2.2-Linux-64/lib:$LD_LIBRARY_PATH"
+  * at the Julia prompt, run Pkg.add("KNITRO")
+  * test that KNITRO.jl works by runnning Pkg.test("KNITRO")
+
+
 
 # Further reading
 * InfrastructureModels: https://github.com/lanl-ansi/InfrastructureModels.jl
