@@ -19,6 +19,7 @@ TODO...
 The PowerModels can be installed using Julia's package manager, see instructions at https://lanl-ansi.github.io/PowerModels.jl/stable/#Installation
 
 ## Installation of custom-built IPOPT binary for JuMP 
+### Building of IPOPT with executable file
 Note that in order to obtain the Ipopt AMPL solver executable we need to first obtain ASL (AMPL Solver Library) i.e., ThirdParty-ASL, and then use configure with --with-asl flags). The ASL source code is available at COIN-OR's ThirdParty-ASL project, which can be used to build a library that is recognized by Ipopt's build system. 
   * https://github.com/coin-or-tools/ThirdParty-ASL
   * ./get.ASL
@@ -45,6 +46,7 @@ ADD_FFLAGS="-fPIC -fexceptions -fbackslash"       \
  --with-pardiso="-L/usr/local/Cellar/gcc/9.3.0_1/lib/gcc/9 /Users/Juraj/Libraries/pardiso/libpardiso700-MACOS-X86-64.dylib -lgfortran -lgomp -lquadmath"
 </code></pre>
 
+### Installation of custom build IPOPT
 The installation of such custom-built IPOPT can be used for JuMP (https://github.com/jump-dev/Ipopt.jl), see demo example at `/Users/Juraj/Documents/Code/Julia/customIpopt.jl`:
 `JULIA_IPOPT_LIBRARY_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/lib" JULIA_IPOPT_EXECUTABLE_PATH="/Users/Juraj/Documents/Code/Julia/ipopt-git/myinstall/bin" julia /Users/Juraj/.julia/packages/Ipopt/ruIXY/deps/build.jl --verbose`
 
