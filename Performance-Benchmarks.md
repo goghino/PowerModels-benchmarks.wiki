@@ -8,7 +8,7 @@ Example of execution of the scripts
 ## Results
 Summary of the results (e.g. table with rows for cases and columns for different solvers, one table for time and one for iterations)
 
-| Iterations | IPOPT (mumps) | IPOPT (Pardiso) | IPOPT (KNITRO) | ... |
+| Iterations | IPOPT (mumps) | IPOPT (Pardiso) |     KNITRO     | ... |
 |:----------:|:-------------:|:---------------:|:--------------:|:---:|
 |     case 1 |             1 |               4 |              7 |   . |
 |     case 2 |             2 |               5 |              8 |   . |
