@@ -1,9 +1,9 @@
 ## Design of the benchmarks
 
 Example of execution of the scripts 
-* how to configure the benchmarks cases and options
-* how to run script to submit the jobs
-* how to run script to extract the results
+* how to configure the benchmarks cases and options (which file needs to be edited, please show an example)
+* how to run script to submit the jobs (location of the script and parameters, please show an example)
+* how to run script to extract the results (location of the script and parameters, please show an example)
 
 ## Results
 Summary of the results (e.g. table with rows for cases and columns for different solvers, one table for time and one for iterations)
