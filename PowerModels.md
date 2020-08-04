@@ -1,7 +1,7 @@
 # General description of the package
 TODO...
 
-# Preparation of the environment
+# Preparation of the environment and prerequisites
 
 ## Julia Installation:
 * Julia - download binary v1.4.2 https://julialang.org/downloads/
@@ -13,6 +13,10 @@ TODO...
 1. Build from source https://github.com/JuliaLang/julia/tree/v1.4.2
 2. Or get a precompiled binary (see above)
 3. Create a module to set the environment
+
+# Installation of PowerModels
+
+The PowerModels can be installed using Julia's package manager, see instructions at https://lanl-ansi.github.io/PowerModels.jl/stable/#Installation
 
 ## Installation of custom-built IPOPT binary for JuMP 
 Note that in order to obtain the Ipopt AMPL solver executable we need to first obtain ASL (AMPL Solver Library) i.e., ThirdParty-ASL, and then use configure with --with-asl flags). The ASL source code is available at COIN-OR's ThirdParty-ASL project, which can be used to build a library that is recognized by Ipopt's build system. 
