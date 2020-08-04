@@ -13,3 +13,10 @@ Summary of the results (e.g. table with rows for cases and columns for different
 |     case 1 |             1 |               4 |              7 |   . |
 |     case 2 |             2 |               5 |              8 |   . |
 |     case 3 |             3 |               6 |              9 |   . |
+
+
+| Time (s)   | IPOPT (mumps) | IPOPT (Pardiso) |     KNITRO     | ... |
+|:----------:|:-------------:|:---------------:|:--------------:|:---:|
+|     case 1 |          1.11 |            4.44 |           7.77 |   . |
+|     case 2 |          2.22 |            5.55 |           8.88 |   . |
+|     case 3 |          3.33 |            6.66 |           9.99 |   . |
