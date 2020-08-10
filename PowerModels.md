@@ -66,6 +66,7 @@ If it still does not work, remove the `~/.julia` folder and redo the custom inst
   * export LD_LIBRARY_PATH="$HOME/knitro-12.2.2-Linux-64/lib:$LD_LIBRARY_PATH"
   * at the Julia prompt, run Pkg.add("KNITRO")
   * test that KNITRO.jl works by runnning Pkg.test("KNITRO")
+* Use KNITRO by specifying `with_optimizer(KNITRO.Optimizer)`
 
 
 
