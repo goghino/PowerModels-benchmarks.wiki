@@ -116,4 +116,12 @@ Summary of the results (e.g. table with rows for cases and columns for different
 |----------------|--------------------|--------------------|
 
 
-### Formulation 2
+### Formulation DCP
+
+### Formulation IVR
+
+### Formulation SOCW
+
+### Formulation QCRM
+
+### Formulation SOCBF
