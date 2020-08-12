@@ -8,15 +8,27 @@ The script run_bench.py to run a pool jobs is located in src/ folder. This scrip
 mypath --> the path of cases file 
 optimizer --> type of different solvers ("knitro","ipopt")
 formulation --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
+Ex. python run_bench.py cases/pglib-opf/ knitro ACP
 
 For the "ipopt" solver this script splits the cases into a pool of maximum 10 jobs which run on the "slim" partition of the ICS cluster.
 For the "knitro" solver case this script create 1 job containing all the benchmark which run sequentially on node "icsnode11" of "gpu" partition.
-The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation
+The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. logs_matpower_ipopt_ACP/
+
+
 
 * how to run script to extract the results (location of the script and parameters, please show an example)
+To extract the results we need to use the wrapperIPOT.py.
+The wrapperIPOT.py script wraps the logs in a given log folder into a pandas dataframe and generate a csv with a neme generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. results_matpower_knitro_SOCBF.csv
+The csv file related to a given benchmark is placed into the csv_result/ folder
+
+Ex. python wrapperIPOT.py logs_matpower_knitro_QCRM/
+
 
 ## Results
 Summary of the results (e.g. table with rows for cases and columns for different solvers, one table for time and one for iterations)
+The mergeInfo.py script give a type of case (matpower,pglib-opf) as argument is used to merge the results for each type of formulation  (["ACP","ACR","ACT","IVR"]) creating one table for time and one for iterations, with rows for cases and columns for different solvers (ipopt, knitro).
+
+Ex. python mergeInfo.py matpower
 
 ### Formulation ACP
 
