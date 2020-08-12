@@ -1,8 +1,8 @@
 ## Design of the benchmarks
 
 Example of execution of the scripts 
-* **how to configure the benchmarks cases and options (which file needs to be edited, please show an example)**
-* **how to run script to submit the jobs (location of the script and parameters, please show an example)**
+**how to configure the benchmarks cases and options (which file needs to be edited, please show an example)**
+**how to run script to submit the jobs (location of the script and parameters, please show an example)**
 
 The script run_bench.py to run a pool jobs is located in src/ folder. This script take in input 3 arguments:
 * mypath --> the path of cases file 
@@ -19,7 +19,7 @@ The name of the folder containing the outputs is generated given the : type_case
 
 
 
-* **how to run script to extract the results (location of the script and parameters, please show an example)**
+**how to run script to extract the results (location of the script and parameters, please show an example)**
 To extract the results we need to use the wrapperIPOT.py.
 The wrapperIPOT.py script wraps the logs in a given log folder into a pandas dataframe and generate a csv with a neme generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. results_matpower_knitro_SOCBF.csv
 The csv file related to a given benchmark is placed into the csv_result/ folder
