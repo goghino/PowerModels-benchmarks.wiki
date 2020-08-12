@@ -8,10 +8,13 @@ The script run_bench.py to run a pool jobs is located in src/ folder. This scrip
 * mypath --> the path of cases file 
 * optimizer --> type of different solvers ("knitro","ipopt")
 * formulation --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
+
 Ex. python run_bench.py cases/pglib-opf/ knitro ACP
 
 For the "ipopt" solver this script splits the cases into a pool of maximum 10 jobs which run on the "slim" partition of the ICS cluster.
+
 For the "knitro" solver case this script create 1 job containing all the benchmark which run sequentially on node "icsnode11" of "gpu" partition.
+
 The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. logs_matpower_ipopt_ACP/
 
 
