@@ -2,7 +2,17 @@
 
 Example of execution of the scripts 
 * how to configure the benchmarks cases and options (which file needs to be edited, please show an example)
-* how to run script to submit the jobs (location of the script and parameters, please show an example)
+* **how to run script to submit the jobs (location of the script and parameters, please show an example)**
+
+The script run_bench.py to run a pool jobs is located in src/ folder. This script take in input 3 arguments:
+mypath --> the path of cases file 
+optimizer --> type of different solvers ("knitro","ipopt")
+formulation --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
+
+For the "ipopt" solver this script splits the cases into a pool of maximum 10 jobs which run on the "slim" partition of the ICS cluster.
+For the "knitro" solver case this script create 1 job containing all the benchmark which run sequentially on node "icsnode11" of "gpu" partition.
+The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation
+
 * how to run script to extract the results (location of the script and parameters, please show an example)
 
 ## Results
