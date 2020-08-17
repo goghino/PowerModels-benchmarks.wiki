@@ -1,42 +1,38 @@
 ## Design of the benchmarks
 
-Example of execution of the scripts 
 
-**how to configure the benchmarks cases and options (which file needs to be edited, please show an example)**
+**How to run the script with benchmarks (location of the script and parameters, please show an example)**
 
-**how to run script to submit the jobs (location of the script and parameters, please show an example)**
+The script `run_bench.py` runs a pool jobs is located in a specified folder. This script takes 3 input arguments:
+* `mypath` --> the path of cases file 
+* `optimizer` --> type of different solvers ("knitro","ipopt")
+* `formulation` --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
 
-The script run_bench.py to run a pool jobs is located in src/ folder. This script take in input 3 arguments:
-* mypath --> the path of cases file 
-* optimizer --> type of different solvers ("knitro","ipopt")
-* formulation --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
-
-Ex. python run_bench.py cases/pglib-opf/ knitro ACP
+Ex. `python run_bench.py cases/pglib-opf/ knitro ACP`
 
 For the "ipopt" solver this script splits the cases into a pool of maximum 10 jobs which run on the "slim" partition of the ICS cluster.
 
-For the "knitro" solver case this script create 1 job containing all the benchmark which run sequentially on node "icsnode11" of "gpu" partition.
+For the "knitro" solver case this script create 1 job containing all the benchmark which run sequentially on node "icsnode11" of "gpu" partition (the KNITRO liencse is bound to a specific compute node).
 
 The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. logs_matpower_ipopt_ACP/
 
 
 
-**how to run script to extract the results (location of the script and parameters, please show an example)**
+**How to run script to extract the results (location of the script and parameters, please show an example)**
 
-To extract the results we need to use the wrapperIPOT.py.
-The wrapperIPOT.py script wraps the logs in a given log folder into a pandas dataframe and generate a csv with a neme generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. results_matpower_knitro_SOCBF.csv
+To extract the results we need to use the `wrapperIPOT.py`.
+The `wrapperIPOT.py` script wraps the logs in a given log folder into a pandas dataframe and generate a csv with a neme generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. results_matpower_knitro_SOCBF.csv
 The csv file related to a given benchmark is placed into the csv_result/ folder
 
-Ex. python wrapperIPOT.py logs_matpower_knitro_QCRM/
+Ex. `python wrapperIPOT.py logs_matpower_knitro_QCRM/`
 
 
-**## Results**
-**Summary of the results (e.g. table with rows for cases and columns for different solvers, one table for time and one for iterations)**
-The mergeInfo.py script give a type of case (matpower,pglib-opf) as argument is used to merge the results for each type of formulation  (["ACP","ACR","ACT","IVR"]) creating one table for time and one for iterations, with rows for cases and columns for different solvers (ipopt, knitro).
+## Results
+The `mergeInfo.py` script takes a type of the case (matpower,pglib-opf) as an argument and merges the results for each type of formulation  (["ACP","ACR","ACT","IVR"]) creating one table for time and one for iterations, with rows for cases and columns for different solvers (ipopt, knitro).
 
-Ex. python mergeInfo.py matpower
+Ex. `python mergeInfo.py matpower`
 
-To run the benchmarks i've used the examples from the pglib-opf repository https://github.com/power-grid-lib/pglib-opf
+To run the benchmarks I've used the examples from the pglib-opf repository https://github.com/power-grid-lib/pglib-opf
 ### Formulation ACP
 |----------------------------|------------------|-------------------|
 | case                       | iterations_ipopt | iterations_knitro |
