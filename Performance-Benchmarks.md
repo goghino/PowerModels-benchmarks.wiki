@@ -6,7 +6,7 @@
 The script `run_bench.py` runs a pool jobs is located in a specified folder. This script takes 3 input arguments:
 * `mypath` --> the path of cases file 
 * `optimizer` --> type of different solvers ("knitro","ipopt")
-* `formulation` --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT,IVR)
+* `formulation` --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT)
 
 Ex. `python run_bench.py cases/pglib-opf/ knitro ACP`
 
@@ -28,7 +28,7 @@ Ex. `python wrapperIPOT.py logs_matpower_knitro_QCRM/`
 
 
 ## Results
-The `mergeInfo.py` script takes a type of the case (matpower,pglib-opf) as an argument and merges the results for each type of formulation  (["ACP","ACR","ACT","IVR"]) creating one table for time and one for iterations, with rows for cases and columns for different solvers (ipopt, knitro).
+The `mergeInfo.py` script takes a type of the case (matpower,pglib-opf) as an argument and merges the results for each type of formulation  (["ACP","ACR","ACT"]) creating one table for time and one for iterations, with rows for cases and columns for different solvers (ipopt, knitro).
 
 Ex. `python mergeInfo.py matpower`
 
