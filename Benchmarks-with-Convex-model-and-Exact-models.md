@@ -11,7 +11,8 @@ ex. python evalObj_Gap.py pglib-opf
 
 **Procedure:**
 
-1) logs folder --> wrapperObjective_IPOT.py ->  2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
+1) logs folder --> wrapperObjective_IPOT.py ->  
+2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
 
 
  
