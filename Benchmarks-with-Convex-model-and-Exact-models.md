@@ -1,6 +1,8 @@
 
 With these benchmarks we evaluate the optimality gap between the convexified and exact model as 
-gap = (f_exact - f_convex)/f_exact
+
+**gap = (f_exact - f_convex)/f_exact**
+
 where f_ is the objective function value of the exact or convex formulation
 
 f_exact --> ACP formulation
