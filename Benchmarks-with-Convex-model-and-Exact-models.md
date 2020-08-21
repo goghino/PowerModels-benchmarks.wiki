@@ -21,7 +21,7 @@ ex. python evalObj_Gap.py pglib-opf
 1) logs folder --> wrapperObjective_IPOT.py ->  
 2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
 
-### Comparison of the the solution time
+### Comparison of the the solution time and iterations between Convex model and Exact models
 Compare compare iteration and solution time of convex modedel with the exact models:
 1) logs folder --> wrapperIPOT.py --> 
 2) csv_results/ .csv --> mergeInfoObj.py --> csv_formulations/objectives/ .csv iteration and time results
