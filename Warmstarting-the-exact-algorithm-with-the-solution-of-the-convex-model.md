@@ -26,6 +26,7 @@ The script that solves the convex model and uses the solution to initialize the 
 
 
 The python wrapper to run the benchmark for all cases is executed as follows:
+
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
 ex.   `python run_bench2.py cases/matpower/ ipopt ACP`
@@ -33,6 +34,7 @@ ex.   `python run_bench2.py cases/matpower/ ipopt ACP`
 ***
 
 **Processing the output logs and producing the comprehensive results:**
+
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
 ex. `python wrapperIPOT.py logs2_matpower_ipopt_ACP/`
@@ -41,6 +43,7 @@ ex. `python wrapperIPOT.py logs2_matpower_ipopt_ACP/`
 ***
 
 **Create the table that compares iteration and solution time of the warmstarted exact algorithm (initialized with the solution of the convex model)  with the iteration and solution time  of exact algorithm executed without being initialized**
+
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
 ex. `python mergeInfoObj.py matpower ipopt exact`
@@ -48,6 +51,7 @@ ex. `python mergeInfoObj.py matpower ipopt exact`
 # Results
 
 First, we use the trivial case for simplicity, e.g. the 3 bus case. 
+
 **TODO: Here is a good place to show how to run the scripts introduced above, e.g. which scripts need to be executed and what are the arguments**
 
 **TODO: could you please paste here output from the ipopt (progress of the iterations for both normal run and the run with the warmstart? Use the notation _Warmstart_ for the exact model initialized with the convex solution, and exact (or _Flatstart_) for the normal run of the exact model**
