@@ -1,6 +1,6 @@
-With these benchmarks we see if initializing the exact algorithm with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
+This set of benchmarks investigates if initializing the exact algorithm with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
 
-The test started with one of the trivial cases for simplicity, e.g. 3 bus case. The PowerModels takes the initial point for the solution algorithm from the input case, so the new julia script run_powermodel2.jl save the solution of the convex model and somehow insert it into the benchmark case file before solving the exact model:
+First, we use the trivial case for simplicity, e.g. the 3 bus case. The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `run_powermodel2.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model:
 
 time solve --> case3     convex start  = 1.1067039966583252 |. exact only=   4.233736038208009  |
 
