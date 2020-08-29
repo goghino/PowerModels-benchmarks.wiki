@@ -1,29 +1,54 @@
-This set of benchmarks investigates if initializing the exact algorithm with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
+# Introduction
+This set of benchmarks investigates if initializing the exact model with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
 
-First, we use the trivial case for simplicity, e.g. the 3 bus case. The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `run_powermodel2.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model:
+The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `run_powermodel2.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model: `TODO: please use some more meaningful names for the scripts, instead of run_powermodel2.jl use warmstart.jl or similar`
+
+`convex_result = run_opf(data, DCPPowerModel, with_optimizer(KNITRO.Optimizer))`
+
+`PowerModels.update_data!(data, convex_result["solution"])`
+
+`result = run_opf(data, type_formulation, with_optimizer(KNITRO.Optimizer))`
+
+### Implementation:
+
+**Description of the source files:**
+
+The script that solves the convex model and uses the solution to initialize the exact model is implemented in file `run_powermodel2.jl`. The script takes the following arguments, where their meaning is explained below:
+
+`run_powermodel2.jl <path> <solver> <formulation>`
+
+* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
+
+
+The python wrapper to run the benchmark for all cases is executed as follows:
+**TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
+
+ex.   python run_bench2.py cases/matpower/ ipopt ACP
+
+**Processing the output logs and producing the comprehensive results:**
+
+ex. python wrapperIPOT.py logs2_matpower_ipopt_ACP/
+
+
+**Create the table that compares iteration and solution time of the warmstarted exact algorithm (initialized with the solution of the convex model)  with the iteration and solution time  of exact algorithm executed without being initialized**
+
+ex. python mergeInfoObj.py matpower ipopt exact
+
+# Results
+
+First, we use the trivial case for simplicity, e.g. the 3 bus case. 
+**TODO: could you please paste here output from the ipopt (progress of the iterations for both normal run and the run with the warmstart? Use the notation _Warmstart_ for the exact model initialized with the convex solution, and exact (or _Flatstart_) for the normal run of the exact model**
 
 time solve --> case3     convex start  = 1.1067039966583252 |. exact only=   4.233736038208009  |
 
 iteration --> case3       convex start  = 0.0          |.  exact only= 13.0                  |
 
-### Procedure:
-
-**Run benchmarks script:**
-
-ex.   python run_bench2.py cases/matpower/ ipopt ACP
-
-**Create the csv file:**
-
-ex. python wrapperIPOT.py logs2_matpower_ipopt_ACP/
-
-**Compare iteration and solution time of exact algorithm initialized with the solution of the convex model  with the iteration and solution time  of exact algorithm executed without being initialized**
-
-ex. python mergeInfoObj.py matpower ipopt exact
-# Results
 ### Benchmarks with matpower cases and ipopt optimizer
 
 |-----------------|--------------------|--------------------|
-| case            | time_CONVEX_start  | time_EXACT_only    |
+| case            | time_WARMSTART     |   time_FLATSTART   |
 |-----------------|--------------------|--------------------|
 | case7_tplgy     | 1.1220619678497314 | 4.2637150287628165 |
 |-----------------|--------------------|--------------------|
@@ -136,6 +161,7 @@ ex. python mergeInfoObj.py matpower ipopt exact
 
 
 ### Benchmarks with pglib-opf cases and ipopt optimizer
+**TODO: this table is missing time_EXACT_only results and side by side comparison** 
 |----------------------------|------------|--------------------|
 | case                       | iterations | time               |
 |----------------------------|------------|--------------------|
