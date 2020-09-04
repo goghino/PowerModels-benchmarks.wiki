@@ -1,5 +1,18 @@
 # General description of the package
-TODO...
+
+* data/                   :  Benchmarks case files folder
+* doc/                    :  Documentation folder
+* libraries/              :  Power Flow Optimization Libraries (IPOPT, custom-build IPOPT+Pardiso)
+
+* src/                    :  python script to execute the benchmarks and julia script that solves the convex model
+* src/csv_formulations/   :  table that compares iteration and solution time of exact and convex model
+* src/csv_formulations/compare_warmStart/     :  table that compares iteration and solution time of the warmstarted exact algorithm (initialized with the solution of the convex model) with the iteration and solution time of exact algorithm executed without being initialized
+* src/csv_results/                       :  iteration and solution time for each benchmarks case
+* src/csv_results/objectives             :  objective value results for each benchmarks case
+* src/csv_results/objectives/GPAs        :  table which contains the objective function value gap of the convex modedel with the exact models
+
+
+
 
 # Preparation of the environment and prerequisites
 
