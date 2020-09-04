@@ -1,6 +1,6 @@
 # Introduction
 
-With these benchmarks we evaluate the optimality gap between the convexified and exact model as 
+This set of benchmarks investigates the optimality gap between the convexified and exact model as 
 
 **gap = (f_exact - f_convex)/f_exact**
 
@@ -13,7 +13,49 @@ f_convex --> DCP formulation
 
 **Description of the source files:**
 
-Create a csv file with the OBJ results of each case using wrapperObjective_IPOT.py
+The script that solves the convex model is implemented in file `run_powermodel.jl`. The script takes the following arguments, where their meaning is explained below:
+
+`run_powermodel.jl <path> <solver> <formulation>`
+
+* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
+
+The python wrapper to run the benchmark for all cases is executed as follows:
+
+`run_bench.py  <path> <solver> <formulation>` 
+* _path_: path to the specific benchmark case set, e.g. `cases/matpower/`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
+
+***
+
+Processing the output logs and producing the comprehensive results related to the objective value:
+
+`wrapperObjective_IPOT.py <path> `
+
+* _path_: path to the specific output folder of the benchmark case, e.g. `logs_pglib-opf_ipopt_ACP/`
+
+***
+
+The script that create the table that compares the solution time and iterations between Convex model and Exact models is implemented in file `mergeInfoObj.py`. The script takes the following arguments, where their meaning is explained below:
+
+`mergeInfoObj.py <case> <solver> <start-type>`
+
+* _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
+
+***
+
+The script that evaluate the objective function value gap of the convex modedel with the exact models is implemented in file `evalObj_Gap.py`. The script takes the following arguments, where their meaning is explained below:
+
+`evalObj_Gap.py <case>`
+* _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
+
+
+## Results
+
 
 ex. python wrapperObjective_IPOT.py logs_pglib-opf_ipopt_ACP
 
@@ -26,18 +68,12 @@ Procedure:
 1) logs folder --> wrapperObjective_IPOT.py ->  
 2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
 
-Comparison of the the solution time and iterations between Convex model and Exact models
+
 Compare compare iteration and solution time of convex modedel with the exact models:
 1) logs folder --> wrapperIPOT.py --> 
 2) csv_results/ .csv --> mergeInfoObj.py --> csv_formulations/objectives/ .csv iteration and time results
 
-`mergeInfoObj.py <case> <solver> <start-type>`
 
-* _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
-* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
-* _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
-
-## Results
 
 ### Benchmarks with IPOPT optimizer
 
