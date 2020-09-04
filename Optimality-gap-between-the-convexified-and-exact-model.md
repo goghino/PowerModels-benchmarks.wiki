@@ -1,3 +1,4 @@
+# Introduction
 
 With these benchmarks we evaluate the optimality gap between the convexified and exact model as 
 
@@ -7,6 +8,10 @@ where f_ is the objective function value of the exact or convex formulation
 
 f_exact --> ACP formulation
 f_convex --> DCP formulation
+
+### Implementation:
+
+**Description of the source files:**
 
 **Create a csv file with the OBJ results of each case using wrapperObjective_IPOT.py**
 
@@ -29,7 +34,7 @@ Compare compare iteration and solution time of convex modedel with the exact mod
 
 ## Results
 
-# Benchmarks with IPOPT optimizer
+### Benchmarks with IPOPT optimizer
 
 | case                       | objective_val_CONVEX | objective_val_EXACT | GAP %               | 
 |----------------------------|----------------------|---------------------|---------------------| 
@@ -172,7 +177,7 @@ Compare compare iteration and solution time of convex modedel with the exact mod
 | pglib_opf_case6468_rte     | 8.519285917282103  | 142.40923786163333 | 
 | pglib_opf_case57_ieee      | 1.1181361675262451 | 4.325567960739137  | 
 
-# Benchmarks with KNITRO optimizer
+###  Benchmarks with KNITRO optimizer
 | case                       | objective_val_CONVEX | objective_val_EXACT | GAP %                | 
 |----------------------------|----------------------|---------------------|----------------------| 
 | pglib_opf_case500_tamu     | 72578.2979800385     | 70784.466235826     | -2.5342166715450754  | 
