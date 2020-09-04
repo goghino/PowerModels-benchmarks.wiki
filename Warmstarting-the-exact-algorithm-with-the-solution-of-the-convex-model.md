@@ -61,7 +61,9 @@ ex. julia warmstart.jl cases/matpower/case3.m ipopt ACP
 Then we get the  following output into the benchmark case file:
 
 ### IPOPT output (progress of the iterations for both normal run and the run with the warmstart) 
+
 ** _Flatstart_**
+
 iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  norm(d)    |  lg(rg)| alpha_du |alpha_pr | ls
 |:---:  |:---:          |:---:   |  :---:  |  :---:  |:---:      |:---:  |:---:  |   :---:  | :---:  | 
    0 | 6.3949934e+00 |1.20e+00  |2.46e+01  | -1.0  |    0.00e+00 |   - |  0.00e+00  |0.00e+00   |  0
