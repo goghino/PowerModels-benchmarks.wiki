@@ -56,10 +56,15 @@ The script that evaluate the objective function value gap of the convex modedel 
 
 ## Results
 
+To run the benchmarks firstly use the python `run_bench.py` script to run the benchmark case set:
+
+ex.  python run_bench.py cases/matpower/ ipopt ACP
+
+Then to wrap the information related to the objective value into a csv file use the wrapperObjective_IPOT.py. The csv file will be placed into the `csv_results/objectives/` folder:
 
 ex. python wrapperObjective_IPOT.py logs_pglib-opf_ipopt_ACP
 
-Evaluate the objective function value gap of the convex modedel with the exact models using the python evalObj_Gap.py script
+Evaluate the objective function value gap of the convex modedel with the exact models using the python evalObj_Gap.py script. The csv file with the results will be placed into the `csv_results/objectives/GAPs/` folder:
 
 ex. python evalObj_Gap.py pglib-opf
 
@@ -68,8 +73,12 @@ Procedure:
 1) logs folder --> wrapperObjective_IPOT.py ->  
 2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
 
+***
 
-Compare compare iteration and solution time of convex modedel with the exact models:
+To create the table that compare iteration and solution time of convex modedel with the exact models use the python `mergeInfoObj.py`. The csv file with the results will be placed into the `csv_formulations/objectives/` folder:
+
+Procedure:
+
 1) logs folder --> wrapperIPOT.py --> 
 2) csv_results/ .csv --> mergeInfoObj.py --> csv_formulations/objectives/ .csv iteration and time results
 
