@@ -31,7 +31,7 @@ Compare compare iteration and solution time of convex modedel with the exact mod
 
 # Benchmarks with IPOPT optimizer
 
-| case                       | objective_val_CONVEX | objective_val_EXACT | GAP                 | 
+| case                       | objective_val_CONVEX | objective_val_EXACT | GAP %               | 
 |----------------------------|----------------------|---------------------|---------------------| 
 | pglib_opf_case500_tamu     | 70784.44315242801    | 72578.29627409183   | 2.4716109550013936  | 
 | pglib_opf_case3375wp_k     | 7317011.709742535    | 7438169.412912087   | 1.6288645289421786  | 
@@ -173,7 +173,7 @@ Compare compare iteration and solution time of convex modedel with the exact mod
 | pglib_opf_case57_ieee      | 1.1181361675262451 | 4.325567960739137  | 
 
 # Benchmarks with KNITRO optimizer
-| case                       | objective_val_CONVEX | objective_val_EXACT | GAP                  | 
+| case                       | objective_val_CONVEX | objective_val_EXACT | GAP %                | 
 |----------------------------|----------------------|---------------------|----------------------| 
 | pglib_opf_case500_tamu     | 72578.2979800385     | 70784.466235826     | -2.5342166715450754  | 
 | pglib_opf_case3375wp_k     | 7438169.48087319     | 7317011.77449645    | -1.6558358809676474  | 
