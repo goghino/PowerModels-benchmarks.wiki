@@ -2,7 +2,7 @@
 This set of benchmarks investigates if initializing the exact model with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
 
 **TODO: please use some more meaningful names for the scripts, instead of run_powermodel2.jl use warmstart.jl or similar**
-The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `run_powermodel2.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model: 
+The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `warmstart.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model: 
 
 
 
@@ -16,9 +16,9 @@ The PowerModels takes the initial point for the solution algorithm from the inpu
 
 **Description of the source files:**
 
-The script that solves the convex model and uses the solution to initialize the exact model is implemented in file `run_powermodel2.jl`. The script takes the following arguments, where their meaning is explained below:
+The script that solves the convex model and uses the solution to initialize the exact model is implemented in file `warmstart.jl`. The script takes the following arguments, where their meaning is explained below:
 
-`run_powermodel2.jl <path> <solver> <formulation>`
+`warmstart.jl <path> <solver> <formulation>`
 
 * _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
@@ -29,7 +29,7 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
-ex.   `python run_bench2.py cases/matpower/ ipopt ACP`
+ex.   `python run_bench_warmStart.py cases/matpower/ ipopt ACP`
 
 ***
 
