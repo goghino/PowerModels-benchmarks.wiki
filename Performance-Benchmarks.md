@@ -16,9 +16,7 @@ For the "knitro" solver case this script create 1 job containing all the benchma
 
 The name of the folder containing the outputs is generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. logs_matpower_ipopt_ACP/
 
-
-
-**How to run script to extract the results **
+**How to run script to extract the results**
 
 To extract the results we need to use the `wrapperIPOT.py`.
 The `wrapperIPOT.py` script wraps the logs in a given log folder into a pandas dataframe and generate a csv with a neme generated given the : type_case(matpower,pglib-opf), optimizer,formulation --> Ex. results_matpower_knitro_SOCBF.csv
