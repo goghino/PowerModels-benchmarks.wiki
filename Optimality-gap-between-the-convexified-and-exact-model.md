@@ -13,24 +13,29 @@ f_convex --> DCP formulation
 
 **Description of the source files:**
 
-**Create a csv file with the OBJ results of each case using wrapperObjective_IPOT.py**
+Create a csv file with the OBJ results of each case using wrapperObjective_IPOT.py
 
 ex. python wrapperObjective_IPOT.py logs_pglib-opf_ipopt_ACP
 
-**Evaluate the objective function value gap of the convex modedel with the exact models using the python evalObj_Gap.py script**
+Evaluate the objective function value gap of the convex modedel with the exact models using the python evalObj_Gap.py script
 
 ex. python evalObj_Gap.py pglib-opf
 
-**Procedure:**
+Procedure:
 
 1) logs folder --> wrapperObjective_IPOT.py ->  
 2) csv_results/objectives *.csv  --> evalObj_Gap.py --> csv_results/objectives/GAPs/ *.csv with Gap results
 
-### Comparison of the the solution time and iterations between Convex model and Exact models
+Comparison of the the solution time and iterations between Convex model and Exact models
 Compare compare iteration and solution time of convex modedel with the exact models:
 1) logs folder --> wrapperIPOT.py --> 
 2) csv_results/ .csv --> mergeInfoObj.py --> csv_formulations/objectives/ .csv iteration and time results
 
+`mergeInfoObj.py <case> <solver> <start-type>`
+
+* _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
 
 ## Results
 
