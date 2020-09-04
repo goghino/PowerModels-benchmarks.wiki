@@ -56,7 +56,7 @@ First, we use the trivial case for simplicity, e.g. the 3 bus case.
 
 ***
 
-### ipopt output (progress of the iterations for both normal run and the run with the warmstart) 
+### IPOPT output (progress of the iterations for both normal run and the run with the warmstart) 
 ** _Flatstart_**
 iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  norm(d)    |  lg(rg)| alpha_du |alpha_pr | ls
 |:---:  |:---:          |:---:   |  :---:  |  :---:  |:---:      |:---:  |:---:  |   :---:  | :---:  | 
