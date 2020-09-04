@@ -26,8 +26,8 @@ The script that solves the convex model and uses the solution to initialize the 
 
 The python wrapper to run the benchmark for all cases is executed as follows:
 
-`python run_bench_warmStart.py  <path> <solver> <formulation>` 
-* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
+`run_bench_warmStart.py  <path> <solver> <formulation>` 
+* _path_: path to the specific benchmark case set, e.g. `cases/matpower/`
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
 * _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
 
@@ -36,9 +36,7 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 **Processing the output logs and producing the comprehensive results:**
 
-**TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
-
-`python wrapperIPOT.py <path> `
+`wrapperIPOT.py <path> `
 
 * _path_: path to the specific output folder of the benchmark case, e.g. `logs2_matpower_ipopt_ACP/`
 
@@ -46,9 +44,7 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 **Create the table that compares iteration and solution time of the warmstarted exact algorithm (initialized with the solution of the convex model)  with the iteration and solution time  of exact algorithm executed without being initialized**
 
-**TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
-
-`python mergeInfoObj.py <case> <solver> <start-type>`
+`mergeInfoObj.py <case> <solver> <start-type>`
 
 * _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
@@ -58,9 +54,11 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 First, we use the trivial case for simplicity, e.g. the 3 bus case. 
 
-**TODO: Here is a good place to show how to run the scripts introduced above, e.g. which scripts need to be executed and what are the arguments**
+To run the benchmark case we use the script warmstart.jl :
 
-***
+ex. julia warmstart.jl cases/matpower/case3.m ipopt ACP
+
+Then we get the  following output into the benchmark case file:
 
 ### IPOPT output (progress of the iterations for both normal run and the run with the warmstart) 
 ** _Flatstart_**
