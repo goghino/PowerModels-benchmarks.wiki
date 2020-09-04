@@ -58,7 +58,7 @@ First, we use the trivial case for simplicity, e.g. the 3 bus case.
 
 ### ipopt output (progress of the iterations for both normal run and the run with the warmstart) 
 ** _Flatstart_**
-iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  ||d||    |  lg(rg)| alpha_du |alpha_pr | ls
+iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  norm(d)    |  lg(rg)| alpha_du |alpha_pr | ls
 |:---:  |:---:          |:---:   |  :---:  |  :---:  |:---:      |:---:  |:---:  |   :---:  | :---:  | 
    0 | 6.3949934e+00 |1.20e+00  |2.46e+01  | -1.0  |    0.00e+00 |   - |  0.00e+00  |0.00e+00   |  0
    1 | 1.9678875e+03 | 5.36e-01 | 1.04e+02 | -1.0  |  1.80e+00   |  -  | 5.78e-03   |5.54e-01h  | 1
@@ -69,7 +69,7 @@ iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  ||d||    |  lg(rg)| alph
    6 | 5.3292409e+03 | 5.01e-02 | 3.46e+02 | -1.0  |  1.37e-01   |  -  | 6.54e-01   |2.77e-02h  | 1
    7 | 5.5205184e+03 | 3.21e-02 |1.94e+02  | -1.0  |  1.96e-01   |  -  | 2.39e-01   |3.60e-01h  | 1
    8 | 5.8348400e+03 | 5.52e-03 | 5.79e+01 | -1.0  |  1.41e-01   |  -  | 4.69e-01   | 8.28e-01h | 1
-   9 | 5.9095426e+03 | 6.11e-05 |1.03e+00  |-1.0   |  2.72e-02   |  - | 1.00e+00   |1.00e+00h  | 1
+   9 | 5.9095426e+03 | 6.11e-05 |1.03e+00  | -1.0   |  2.72e-02   |  - | 1.00e+00   |1.00e+00h  | 1
 
 iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
   10  5.9074933e+03 1.06e-06 9.33e-03  -1.7 1.93e-03    -  1.00e+00 1.00e+00f  1
