@@ -48,7 +48,11 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
-ex. `python mergeInfoObj.py matpower ipopt exact`
+`python mergeInfoObj.py <case> <solver> <start-type>`
+
+* _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _start-type_ : type of start normal run and the run with the warmstart possible values `exact` or ``
 
 # Results
 
