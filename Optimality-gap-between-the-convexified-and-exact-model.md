@@ -6,8 +6,8 @@ This set of benchmarks investigates the optimality gap between the convexified a
 
 where `f_` is the objective function value of the exact or convex formulation:
 
-*f_exact --> ACP formulation
-*f_convex --> DCP formulation
+* f_exact --> ACP formulation
+* f_convex --> DCP formulation
 
 ### Implementation:
 
