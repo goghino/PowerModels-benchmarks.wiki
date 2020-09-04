@@ -26,9 +26,11 @@ The script that solves the convex model and uses the solution to initialize the 
 
 The python wrapper to run the benchmark for all cases is executed as follows:
 
-**TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
+`python run_bench_warmStart.py  <path> <solver> <formulation>` 
+* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
 
-ex.   `python run_bench_warmStart.py cases/matpower/ ipopt ACP`
 
 ***
 
@@ -36,8 +38,9 @@ ex.   `python run_bench_warmStart.py cases/matpower/ ipopt ACP`
 
 **TODO: comment on arguments of the script and where is the output, what is the format of the output, also use more meaningful name**
 
-ex. `python wrapperIPOT.py logs2_matpower_ipopt_ACP/`
+`python wrapperIPOT.py <path> `
 
+* _path_: path to the specific output folder of the benchmark case, e.g. `logs2_matpower_ipopt_ACP/`
 
 ***
 
