@@ -54,15 +54,47 @@ First, we use the trivial case for simplicity, e.g. the 3 bus case.
 
 **TODO: Here is a good place to show how to run the scripts introduced above, e.g. which scripts need to be executed and what are the arguments**
 
-**TODO: could you please paste here output from the ipopt (progress of the iterations for both normal run and the run with the warmstart? Use the notation _Warmstart_ for the exact model initialized with the convex solution, and exact (or _Flatstart_) for the normal run of the exact model**
+***
 
-time solve --> case3     convex start  = 1.1067039966583252 |. exact only=   4.233736038208009  |
+### ipopt output (progress of the iterations for both normal run and the run with the warmstart) 
+** _Flatstart_**
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  6.3949934e+00 1.20e+00 2.46e+01  -1.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  1.9678875e+03 5.36e-01 1.04e+02  -1.0 1.80e+00    -  5.78e-03 5.54e-01h  1
+   2  3.9189542e+03 2.21e-01 4.33e+01  -1.0 8.67e-01    -  7.86e-01 5.87e-01h  1
+   3  4.0838932e+03 1.99e-01 3.91e+01  -1.0 3.28e-01    -  9.90e-01 1.01e-01h  1
+   4  4.6246921e+03 1.30e-01 3.00e+01  -1.0 3.88e-01    -  3.99e-01 3.44e-01h  1
+   5  5.3156503e+03 5.15e-02 6.92e+01  -1.0 3.39e-01    -  1.00e+00 6.05e-01h  1
+   6  5.3292409e+03 5.01e-02 3.46e+02  -1.0 1.37e-01    -  6.54e-01 2.77e-02h  1
+   7  5.5205184e+03 3.21e-02 1.94e+02  -1.0 1.96e-01    -  2.39e-01 3.60e-01h  1
+   8  5.8348400e+03 5.52e-03 5.79e+01  -1.0 1.41e-01    -  4.69e-01 8.28e-01h  1
+   9  5.9095426e+03 6.11e-05 1.03e+00  -1.0 2.72e-02    -  1.00e+00 1.00e+00h  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  10  5.9074933e+03 1.06e-06 9.33e-03  -1.7 1.93e-03    -  1.00e+00 1.00e+00f  1
+  11  5.9068856e+03 1.67e-07 3.76e-04  -3.8 7.76e-04    -  1.00e+00 1.00e+00f  1
+  12  5.9068795e+03 3.04e-11 5.44e-08  -5.7 1.12e-05    -  1.00e+00 1.00e+00h  1
+  13  5.9068794e+03 1.07e-15 2.99e-12  -8.6 6.80e-08    -  1.00e+00 1.00e+00h  1
 
-iteration --> case3       convex start  = 0.0          |.  exact only= 13.0                  |
+Number of Iterations....: 13
+
+**_Warmstart_ output**
+
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  6.3949934e+00 1.20e+00 2.58e+01  -1.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  3.7316806e+03 2.45e-01 1.40e+02  -1.0 1.80e+00    -  5.79e-03 7.96e-01h  1
+   2  4.1037615e+03 1.93e-01 1.11e+02  -1.0 4.18e-01    -  9.69e-01 2.13e-01h  1
+   3  4.2609589e+03 1.72e-01 2.09e+02  -1.0 2.84e-01    -  1.00e+00 1.08e-01h  1
+   4  5.3917782e+03 4.06e-02 1.19e+02  -1.0 4.03e-01    -  1.00e+00 7.64e-01h  1
+   5  5.7835283e+03 5.55e-17 1.00e-06  -1.0 9.50e-02    -  1.00e+00 1.00e+00h  1
+   6  5.7820816e+03 2.22e-16 2.83e-08  -2.5 1.37e-03    -  1.00e+00 1.00e+00f  1
+   7  5.7820343e+03 4.16e-17 1.50e-09  -3.8 4.48e-05    -  1.00e+00 1.00e+00f  1
+   8  5.7820321e+03 1.11e-16 1.84e-11  -5.7 2.12e-06    -  1.00e+00 1.00e+00f  1
+   9  5.7820320e+03 2.22e-16 8.78e-14  -8.6 2.62e-08    -  1.00e+00 1.00e+00f  1
+
+Number of Iterations....: 9
+
 
 ### Benchmarks with matpower cases and ipopt optimizer
-
-TODO: please fix the tables so that they appear nice at the wiki page, remove the separators between the rows of the table, e.g. as in the following table
 
 | case            | time_WARMSTART [s] | time_FLATSTART [s] | 
 |-----------------|--------------------|--------------------| 
