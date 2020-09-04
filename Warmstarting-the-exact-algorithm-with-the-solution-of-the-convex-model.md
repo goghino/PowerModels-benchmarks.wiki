@@ -52,7 +52,7 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 
 * _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
-* _start-type_ : type of start normal run and the run with the warmstart possible values `exact` or ``
+* _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
 
 # Results
 
