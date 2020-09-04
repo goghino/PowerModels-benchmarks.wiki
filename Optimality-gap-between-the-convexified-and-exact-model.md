@@ -4,10 +4,10 @@ This set of benchmarks investigates the optimality gap between the convexified a
 
 **gap = (f_exact - f_convex)/f_exact**
 
-where f_ is the objective function value of the exact or convex formulation
+where `f_` is the objective function value of the exact or convex formulation:
 
-f_exact --> ACP formulation
-f_convex --> DCP formulation
+*f_exact --> ACP formulation
+*f_convex --> DCP formulation
 
 ### Implementation:
 
