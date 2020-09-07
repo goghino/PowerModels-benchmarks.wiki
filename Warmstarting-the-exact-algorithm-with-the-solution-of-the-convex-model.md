@@ -49,19 +49,19 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
 * _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
 
+TODO: possible values of start-type?? exact or ???
+
 # Results
-
-First, we use the trivial case for simplicity, e.g. the 3 bus case. 
-
-To run the benchmark case we use the script warmstart.jl :
-
-ex. julia warmstart.jl cases/matpower/case3.m ipopt ACP
-
-Then we get the  following output into the benchmark case file:
 
 ### IPOPT output (progress of the iterations for both normal run and the run with the warmstart) 
 
-** _Flatstart_**
+First, we use the trivial case for simplicity, e.g. the 3 bus case. 
+
+To run the benchmark case we use the script `warmstart.jl`, with the output shown below :
+
+ex. `julia warmstart.jl cases/matpower/case3.m ipopt ACP`
+
+**_Flatstart_**
 
 iter    |  objective    | inf_pr |  inf_du |lg(mu)   |  norm(d)    |  lg(rg)| alpha_du |alpha_pr | ls
 |:---:  |:---:          |:---:   |  :---:  |  :---:  |:---:      |:---:  |:---:  |   :---:  | :---:  | 
@@ -166,7 +166,6 @@ Number of Iterations....: 9
 
 
 ### Benchmarks with pglib-opf cases and ipopt optimizer
-**TODO: this table is missing time_EXACT_only results and side by side comparison** 
 | case                       | time_WARMSTART [s] | time_FLATSTART [s] | 
 |----------------------------|--------------------|--------------------| 
 | pglib_opf_case500_tamu     | 5.683692932128906  | 6.711249828338622  | 
