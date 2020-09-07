@@ -4,6 +4,7 @@ Several high-performance general purpose nonlinear programming solvers, such as 
 
 
 # General description of the repository
+The goal of this project is to investigate capabilities and performance of Julia-based OPF package PowerModels.
 
 * **data/**                   :  Benchmarks case files folder
 * **doc/**                   :  Documentation folder
