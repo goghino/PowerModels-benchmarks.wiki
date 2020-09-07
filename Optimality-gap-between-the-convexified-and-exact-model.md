@@ -1,5 +1,3 @@
-# Introduction
-
 This set of benchmarks investigates the optimality gap between the convexified and exact model as 
 
 **gap = (f_exact - f_convex)/f_exact**
