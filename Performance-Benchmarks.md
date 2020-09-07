@@ -1,12 +1,25 @@
+### OPF implementation in PowerModels
+
+The script that solves the OPF model is implemented in file `run_powermodel.jl`. The script takes the following arguments, where their meaning is explained below:
+
+`run_powermodel.jl <path> <solver> <formulation>`
+
+* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
+
+
 ## Design of the benchmarks
 
 
 **How to run the script with benchmarks**
 
-The script `run_bench.py` runs a pool jobs is located in a specified folder. This script takes 3 input arguments:
-* `mypath` --> the path of cases file 
-* `optimizer` --> type of different solvers ("knitro","ipopt")
-* `formulation` --> type of formulation to use for the benchmark : exact non-convex formulations for now (ACP,ACR,ACT)
+The python wrapper to run the benchmark for all cases is executed as follows:
+
+`run_bench.py  <path> <solver> <formulation>` 
+* _path_: path to the specific benchmark case set, e.g. `cases/matpower/`
+* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
+* _formulation_: OPF formulation, e.g. one of (ACP,ACR,ACT). See more at [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
 
 Ex. `python run_bench.py cases/pglib-opf/ knitro ACP`
 
