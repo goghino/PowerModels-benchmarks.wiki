@@ -9,30 +9,14 @@ where `f_` is the objective function value of the exact or convex formulation:
 * f_exact --> ACP formulation
 * f_convex --> DCP formulation
 
-### Implementation:
+# Benchmarks
+## Running benchmarks
+In order to run the benchmarks, use the `run_bench.py` script with one of the convex formulations (DCP, SOCW, QCRM or SOCBF). The usage of the script is explained at [Performance Benchmarks](https://github.com/goghino/PowerModels-benchmarks/wiki/Performance-Benchmarks#design-of-the-benchmarks)
 
-**Description of the source files:**
+Ex. `python run_bench.py cases/pglib-opf/ knitro DCP`
 
-The script that solves the convex model is implemented in file `run_powermodel.jl`. The script takes the following arguments, where their meaning is explained below:
-
-`run_powermodel.jl <path> <solver> <formulation>`
-
-* _path_: path to the specific benchmark case, e.g. `cases/matpower/case3.m`
-* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
-* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
-
-The python wrapper to run the benchmark for all cases is executed as follows:
-
-`run_bench.py  <path> <solver> <formulation>` 
-* _path_: path to the specific benchmark case set, e.g. `cases/matpower/`
-* _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
-* _formulation_: OPF formulation, see [formulation details](https://lanl-ansi.github.io/PowerModels.jl/stable/formulation-details/#SDP-Relaxation) for more info.
-
-***
-
-Processing the output logs and producing the comprehensive results related to the objective value:
-
-`wrapperObjective_IPOT.py <path> `
+## Processing results
+Processing the output logs and producing the comprehensive results related to the objective value is implemented in the script `wrapperObjective_IPOT.py <path> `
 
 * _path_: path to the specific output folder of the benchmark case, e.g. `logs_pglib-opf_ipopt_ACP/`
 
@@ -54,9 +38,9 @@ The script that evaluate the objective function value gap of the convex modedel 
 * _case_ : type of the benchmark case, possible values `matpower` or `pglib-opf`
 
 
-## Results
+# Results
 
-To run the benchmarks firstly use the python `run_bench.py` script to run the benchmark case set:
+To run the benchmarks, first use the python `run_bench.py` script to run the benchmark case set:
 
 ex.  python run_bench.py cases/matpower/ ipopt ACP
 
