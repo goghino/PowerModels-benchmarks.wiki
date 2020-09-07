@@ -49,7 +49,7 @@ The python wrapper to run the benchmark for all cases is executed as follows:
 * _solver_: optimizer used to solve the benchmark, possible values `ipopt` or `knitro`
 * _start-type_ : normal start or the run with the warmstart, possible values `exact` or ``
 
-TODO: possible values of start-type?? exact or ???
+TODO: possible values of start-type?? exact or ??? Looking at the source file, the function has signature: `def mergeInfo(option,formulation,type_case,optimizer,suffixes,exact_result):`, please describe the other parameters.
 
 # Results
 
