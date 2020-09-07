@@ -1,4 +1,3 @@
-# Introduction
 This set of benchmarks investigates if initializing the exact model with the solution of the convex model helps to reduce the number of iterations (and thus overall time).
 
 The PowerModels takes the initial point for the solution algorithm from the input case, so the new Julia script `warmstart.jl` saves the solution of the convex model and needs to insert it into the benchmark case file before solving the exact model: 
