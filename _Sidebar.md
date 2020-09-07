@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/goghino/PowerModels-benchmarks/wiki/Introduction)
+* [Introduction](https://github.com/goghino/PowerModels-benchmarks/wiki/Home)
 * [Julia](https://github.com/goghino/PowerModels-benchmarks/wiki/Julia-Programming)
 * [PowerModels](https://github.com/goghino/PowerModels-benchmarks/wiki/PowerModels)
 * [Performance Benchmarks](https://github.com/goghino/PowerModels-benchmarks/wiki/Performance-Benchmarks)
