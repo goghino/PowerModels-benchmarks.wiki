@@ -1,4 +1,40 @@
-This page summarizes some useful tricks and good programming practice in Julia (in order to improve code readability or performance)
+This page summarizes installation of Julia and some useful tricks and good programming practice in Julia (in order to improve code readability or performance)
+
+# Julia installation:
+* Julia - download binary v1.4.2 https://julialang.org/downloads/
+* Juno - official Julia’s IDE
+  1. Install Atom
+  2. Install uber-juno package http://docs.junolab.org/latest/man/basic_usage/
+
+**Installation at `icsmaster`**
+1. Build from source https://github.com/JuliaLang/julia/tree/v1.4.2
+2. Or get a precompiled binary (see above)
+3. Create a module to set the environment
+
+```bash
+proc ModulesHelp {   } {
+  global version modroot
+    puts stderr "julia/1.4.2 - sets the Environment for julia 1.4.2 in my home directory"
+}
+
+module-whatis  "Sets the environment for using julia/1.4.2"
+
+###############################################
+###	        ENVIRONMENT VARIABLES:
+###############################################
+
+setenv           JULIA_BINDIR  /home/kardos/privateapps/julia/julia-1.4.2/bin
+
+###############################################
+###	        	  SET PATHS:
+###############################################
+
+prepend-path	 LIBRARY_PATH	        /home/kardos/privateapps/julia/julia-1.4.2/lib
+prepend-path	 LD_LIBRARY_PATH	/home/kardos/privateapps/julia/julia-1.4.2/lib
+prepend-path	 CPATH	                /home/kardos/privateapps/julia/julia-1.4.2/include/julia
+prepend-path	 PATH	                /home/kardos/privateapps/julia/julia-1.4.2/bin
+prepend-path     MANPATH                /home/kardos/privateapps/julia/julia-1.4.2/share/man
+```
 
 # Julia package manager
 The package manager is entered by `]` in REPL mode, show commands by `?`, exit by backspace. The list of available packages is available at http://pkg.julialang.org/. Other useful commands:
