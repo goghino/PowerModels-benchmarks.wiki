@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/goghino/PowerModels-benchmarks/wiki/Home)
-* [Julia](https://github.com/goghino/PowerModels-benchmarks/wiki/Julia-Programming)
+* [Julia](https://github.com/goghino/PowerModels-benchmarks/wiki/Julia)
 * [PowerModels](https://github.com/goghino/PowerModels-benchmarks/wiki/PowerModels)
 * [Performance Benchmarks](https://github.com/goghino/PowerModels-benchmarks/wiki/Performance-Benchmarks)
 * [Convex models](https://github.com/goghino/PowerModels-benchmarks/wiki/Optimality-gap-between-the-convexified-and-exact-model)
